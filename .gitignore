@@ -1,0 +1,24 @@
+.terraform/
+
+# Local state can contain account IDs, ARNs, email addresses, and other identifiers.
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Keep real input values local. Commit terraform.tfvars.example instead.
+terraform.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Terraform-generated diagnostic and override files.
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local CLI configuration and operating-system metadata.
+.terraformrc
+terraform.rc
+.DS_Store
